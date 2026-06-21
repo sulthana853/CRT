@@ -1,0 +1,31 @@
+what is dict?
+list --> collection of ordered elemnts
+mutable--> can be modified
+tuple --> collection of ordered elements
+immutable --> cannot be modified
+
+dict: collection of key_value pairs
+
+    key: values
+    08 : "Manish"
+    dict = {}
+
+#dict is mutable:can be modified
+#"keys" are immutable and "values are "mutable"
+#does not allow duplicates of key and allows dupliactes for values 
+#no fixed indexing
+#searching is very effecient:0(1)
+#dictionary uses hashing technique to search hence 0(1)
+
+list = ["Sulthana","08",21]
+#creation of dictionary
+student = {
+    "Name":"Sulthana",
+    "RollNo":08,
+    "Age":21
+}
+
+Why we use dict?
+1.Labels
+2.properties
+3.Mapping the relationships

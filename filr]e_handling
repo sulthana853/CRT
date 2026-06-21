@@ -1,0 +1,150 @@
+# try:
+#     file = open(r"C:\Users\sulth\Desktop\CRT\s.py", "r")
+#     data = file.read()
+#     print(data)
+#     file.close()
+
+# except FileNotFoundError as e:
+#     print("No file found", e)
+
+
+# try:
+#     file = open(r"C:\Users\sulth\Desktop\CRT\s.py", "w")
+#     file.write("Hello students")
+#     file.close()
+# except FileNotFoundError as e:
+#     print("No file found", e)
+
+    #task:3
+'''
+1.accept filename from user
+handle:
+1.file not found
+2.permission denied
+3.empty file
+Display:
+number of lines :len(file,)
+number of words
+'''
+
+
+
+
+
+# import csv
+# with open("students.csv","w",newline = "") as file:
+#     writer = csv.writer(file)
+#     writer.writerrow(["Name","Age","Branch"])
+#     writer.writerrow(["Rahul",21,"CSE"])
+#     writer.writerrow(["sravani",23,"AI"])
+
+# #Read CSV
+# with open("sulthana.csv","r") as file:
+#     reader = csv.reader(file)
+#     for row in reader:
+#         print(row)
+
+
+# #binary file handling
+# file = open("Image.jpeg","rb")
+# # data = file.read()
+# # print(data)
+# # file.close()
+
+# '''
+# Task 1: count words in a file
+# '''
+# try:
+#     file = open("sample.txt", "r")
+#     data = file.read()
+#     words = data.split()
+#     print("Number of words:", len(words))
+#     file.close()
+# except FileNotFoundError:
+#     print("File not found")
+
+
+
+# try:
+#     file = open("sample.txt", "r")
+
+#     lines = file.readlines()
+
+#     print("Number of lines:", len(lines))
+
+#     file.close()
+
+# except FileNotFoundError:
+#     print("File not found")
+
+# '''
+# task 3:search for a word in file
+# '''
+# try:
+#     file = open("sample.txt", "r")
+#     word = input("Enter word to search: ")
+#     data = file.read()
+#     if word in data:
+#         print("Word found")
+#     else:
+#         print("Word not found")
+#     file.close()
+# except FileNotFoundError:
+#     print("File not found")
+
+'''
+Task 4:copy one file to another
+'''
+# try:
+#     source = open("sample.txt", "r")
+#     destination = open("copy.txt", "w")
+#     data = source.read()
+#     destination.write(data)
+#     print("File copied successfully")
+#     source.close()
+#     destination.close()
+# except FileNotFoundError:
+#     print("File not found")
+
+
+# with open("first.txt","r") as file1:
+#     content = file1.read
+# with open("second.txt:","w") as file2:
+#     content = file2.read()
+# print("file copied")
+
+'''
+Task:
+'''
+with open("sample.txt", "r") as file:
+    content = file.read()
+count = len(content)
+print("Number of characters:", count)
+
+
+'''
+student record management
+A college wanyts to maintain student records peranently 
+write a python program to 
+1.accept student_name and marks
+2.store records in a file named students.txt
+3.display all records
+handle file exceptions properly
+'''
+
+try:
+    name = input("Enter student name: ")
+    marks = input("Enter marks: ")
+
+    # Store record
+    with open("students.txt", "a") as file:
+        file.write(name + " " + marks + "\n")
+
+    print("Record saved")
+
+    # Display records
+    with open("students.txt", "r") as file:
+        print("\nStudent Records:")
+        print(file.read())
+except FileNotFoundError:
+    print("File not found")
